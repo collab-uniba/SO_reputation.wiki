@@ -1,7 +1,14 @@
 ### Get Reputation
 
+Example:
+
 `GET /StackOverflowRESTfulWebService/api/StackOverflow/getReputation/:userId/:date`  
-After entering `userId` and `date` , there will be returned the following results: user id, user's display name, estimated reputation, time elapsed.
+
+After entering `userId` and `date`, the following will be returned: 
+   user id
+   user's display name
+   estimated reputation 
+   time elapsed
 
 ### Parameters
 
