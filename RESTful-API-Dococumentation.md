@@ -1,6 +1,6 @@
-### Get Reputation
+### How to Get Approximate User Reputation in SO
 
-Example:
+#### Example:
 
 `GET /StackOverflowRESTfulWebService/api/StackOverflow/getReputation/:userId/:date`  
 
@@ -10,7 +10,7 @@ By passing a valid `userId` and `date`, the following will be returned:
 *    estimated reputation 
 *    time elapsed
 
-### Parameters
+#### Parameters
 
 <table border="1">
 
@@ -54,7 +54,7 @@ By passing a valid `userId` and `date`, the following will be returned:
 
 </table>
 
-### Response
+#### Response
 
 ```
 Status: 200 OK  
