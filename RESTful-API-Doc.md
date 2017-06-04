@@ -4,7 +4,7 @@ Example:
 
 `GET /StackOverflowRESTfulWebService/api/StackOverflow/getReputation/:userId/:date`  
 
-After entering `userId` and `date`, the following will be returned: 
+By passing a valid `userId` and `date`, the following will be returned: 
 *    user id
 *    user's display name
 *    estimated reputation 
